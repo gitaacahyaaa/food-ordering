@@ -1,0 +1,8 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1100px 600px at 85% -10%,#9B0F26 0%,#5A0712 55%,#3A040B 100%) fixed;color:#fff;font-family:'DM Sans',sans-serif;overflow-x:hidden}
+.font-display{text-transform:uppercase;letter-spacing:.015em}
+.no-bar::-webkit-scrollbar{display:none}.no-bar{scrollbar-width:none}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+.skel{background:linear-gradient(90deg,#f1e2dc 25%,#fbf3ef 50%,#f1e2dc 75%);background-size:200% 100%;animation:shimmer 1.3s infinite}
+@media (prefers-reduced-motion:reduce){.skel{animation:none}html{scroll-behavior:auto}}
