@@ -1,4 +1,4 @@
-# 🍽️ Crimson Table — Food Ordering Website
+# 🍽️ Food Ordering Website
 
 A modern and interactive food ordering website designed to provide a smooth and enjoyable ordering experience. Crimson Table combines an elegant restaurant-inspired interface with practical ordering features, food customization, and a responsive layout.
 
