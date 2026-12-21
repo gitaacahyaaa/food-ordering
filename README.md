@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="./public/hero.jpg" alt="Crimson Table" width="100%" style="border-radius:16px" />
-
-# 🍽️ Crimson Table
-
 ### *Good Food, Great Moments.*
 
 A modern and interactive food ordering website with an elegant restaurant-inspired interface, food customization, and a smooth ordering experience.
