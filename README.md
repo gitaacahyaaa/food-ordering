@@ -80,10 +80,10 @@ A modern and interactive food ordering website with an elegant restaurant-inspir
 
 ```bash
 # 1. Clone the repository
-git clone <your-repository-url>
+git clone https://github.com/gitaacahyaaa/food-ordering.git
 
 # 2. Go to the project folder
-cd crimson-table
+cd "food-ordering/crimson-table 2"
 
 # 3. Install dependencies
 npm install
